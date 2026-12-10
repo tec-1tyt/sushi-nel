@@ -107,7 +107,7 @@ function promoSection(c, lang, t) {
   const giftPic = gift
     ? picture({ base: '/img/venue/promo-tempura', widths: [480, 770], alt: gift.name[lang], width: 770, height: 370, sizes: '(min-width: 1000px) 34vw, 86vw', cls: 'offer__pic' })
     : main?.photo
-      ? picture({ base: `/img/venue/${main.photo}`, widths: [480, 770], alt: main.title[lang], width: 770, height: 469, sizes: '(min-width: 1000px) 34vw, 86vw', cls: 'offer__pic offer__pic--photo' })
+      ? picture({ base: `/img/venue/${main.photo}`, widths: [360, 540], alt: main.title[lang], width: 540, height: 528, sizes: '(min-width: 1000px) 30vw, 80vw', cls: 'offer__pic offer__pic--photo' })
       : dealDish
       ? picture({ base: `/img/menu/${dealDish.id}`, widths: [360, 480], alt: dealDish.name[lang], width: 480, height: 480, sizes: '(min-width: 1000px) 30vw, 70vw', cls: 'offer__pic offer__pic--dish' })
       : '';

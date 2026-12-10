@@ -685,4 +685,4 @@ html:has(.dlg[open]) .chop { opacity: 0 !important; }
 .offer__pic--dish img { max-width: min(100%, 460px); margin-inline: auto; border-radius: 22px; box-shadow: 0 20px 44px rgb(122 30 60 / .18); }
 
 .offer__pic--photo { display: block; }
-.offer__pic--photo img { border-radius: 22px; box-shadow: 0 20px 44px rgb(122 30 60 / .18); }
+.offer__pic--photo img { max-width: min(100%, 460px); margin-inline: auto; border-radius: 22px; box-shadow: 0 20px 44px rgb(122 30 60 / .18); }
