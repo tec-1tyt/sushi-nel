@@ -1381,6 +1381,28 @@
           "available": true
         },
         {
+          "id": "sushi-cup-salmon",
+          "name": {
+            "cs": "Sushi Cup Salmon",
+            "uk": "Суші в стакані з лососем",
+            "en": "Sushi Cup Salmon"
+          },
+          "desc": {
+            "cs": "Sushi rýže, nori, krémový sýr, okurka, čerstvý losos, avokádo, kaviár tobiko, omáčka unagi",
+            "uk": "Суші-рис, норі, крем-сир, огірок, свіжий лосось, авокадо, ікра тобіко, соус унагі",
+            "en": "Sushi rice, nori, cream cheese, cucumber, fresh salmon, avocado, tobiko roe, unagi sauce"
+          },
+          "price": 280,
+          "allergens": [
+            "gluten",
+            "fish",
+            "soybeans",
+            "milk"
+          ],
+          "badge": "new",
+          "available": true
+        },
+        {
           "id": "sushi-sandwich",
           "name": {
             "cs": "Sushi Sendvič",
