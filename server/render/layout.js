@@ -24,7 +24,7 @@ function head({ lang, c, t, title, description, path, noindex }) {
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${esc(canonical)}">
 ${hreflang}<link rel="alternate" hreflang="x-default" href="${url}${path}">
-<meta name="theme-color" content="#fadbe4">
+<meta name="theme-color" content="${season(c) === 'winter' ? '#e4edf8' : '#fadbe4'}">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="restaurant">
 <meta property="og:site_name" content="${esc(c.site.name)}">
@@ -143,11 +143,14 @@ function clientData({ lang, c, t, home }) {
   }).replace(/</g, '\\u003c');
 }
 
+// Holiday look: on while data/site.json has a season that has not ended yet
+const season = (c) => (c.site.season && c.site.season.until >= new Date().toISOString().slice(0, 10) ? c.site.season.name : '');
+
 export function page({ lang, c, t, title, description, path, body, home = false, noindex = false, extra = '' }) {
   return `<!doctype html>
 <html lang="${lang}" class="no-js">
 ${head({ lang, c, t, title, description, path, noindex })}
-<body${home ? ' class="is-home"' : ''}>
+<body class="${[home ? 'is-home' : '', season(c)].filter(Boolean).join(' ')}">
 <a class="skip" href="#main">${esc(t.nav.skip)}</a>
 <canvas class="petals" data-petals aria-hidden="true"></canvas>
 ${nav({ lang, c, t, path, home })}

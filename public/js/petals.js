@@ -8,7 +8,8 @@ export function initPetals(canvas) {
 
   const weak = (navigator.hardwareConcurrency || 8) <= 4 || (navigator.deviceMemory || 8) <= 4;
   const small = innerWidth < 760;
-  const COUNT = small ? (weak ? 8 : 12) : (weak ? 18 : 34);
+  const snow = document.body.classList.contains('winter');
+  const COUNT = snow ? (small ? (weak ? 18 : 30) : (weak ? 45 : 80)) : (small ? (weak ? 8 : 12) : (weak ? 18 : 34));
   const dpr = Math.min(window.devicePixelRatio || 1, small || weak ? 1 : 1.6);
   let W = 0, H = 0;
   const mouse = { x: -999, y: -999, active: false };
@@ -27,7 +28,7 @@ export function initPetals(canvas) {
 
   // One petal shape, drawn once per colour so frames only blit images
   const TINTS = ['rgba(224,110,148,.9)', 'rgba(240,160,186,.95)', 'rgba(200,80,122,.8)'];
-  const sprites = TINTS.map((fill) => {
+  const sprites = snow ? snowSprites() : TINTS.map((fill) => {
     const c = document.createElement('canvas');
     c.width = c.height = 64;
     const g = c.getContext('2d');
@@ -51,6 +52,47 @@ export function initPetals(canvas) {
     return c;
   });
 
+  // Snow: two soft round flakes and two six-armed crystals. A blue rim keeps white visible on the pale page.
+  function snowSprites() {
+    const make = (draw) => {
+      const c = document.createElement('canvas');
+      c.width = c.height = 64;
+      const g = c.getContext('2d');
+      g.translate(32, 32);
+      draw(g);
+      return c;
+    };
+    const dot = (edge) => make((g) => {
+      const grad = g.createRadialGradient(0, 0, 0, 0, 0, 22);
+      grad.addColorStop(0, 'rgba(255,255,255,1)');
+      grad.addColorStop(0.55, 'rgba(255,255,255,.95)');
+      grad.addColorStop(0.75, edge);
+      grad.addColorStop(1, 'rgba(120,155,205,0)');
+      g.fillStyle = grad;
+      g.beginPath();
+      g.arc(0, 0, 22, 0, 6.29);
+      g.fill();
+    });
+    const crystal = (colour) => make((g) => {
+      g.lineCap = 'round';
+      const arms = () => {
+        g.beginPath();
+        for (let i = 0; i < 6; i++) {
+          g.save();
+          g.rotate((i * Math.PI) / 3);
+          g.moveTo(0, 0); g.lineTo(0, -27);
+          g.moveTo(0, -15); g.lineTo(-8, -23);
+          g.moveTo(0, -15); g.lineTo(8, -23);
+          g.restore();
+        }
+        g.stroke();
+      };
+      g.strokeStyle = colour; g.lineWidth = 6; arms();
+      g.strokeStyle = 'rgba(255,255,255,.95)'; g.lineWidth = 2.2; arms();
+    });
+    return [dot('rgba(140,175,222,.85)'), dot('rgba(120,155,205,.7)'), crystal('rgba(116,152,205,.95)'), crystal('rgba(140,175,222,.9)')];
+  }
+
   const rnd = (a, b) => a + Math.random() * (b - a);
   const spawn = (p = {}, anywhere = false) => {
     p.x = rnd(-40, W + 40);
@@ -67,6 +109,14 @@ export function initPetals(canvas) {
     p.ox = 0;
     p.oy = 0;
     p.s = sprites[Math.floor(rnd(0, sprites.length))];
+    if (snow) {
+      const flake = sprites.indexOf(p.s) > 1;
+      p.size = flake ? rnd(small ? 10 : 13, small ? 18 : 26) : rnd(5, small ? 9 : 12);
+      p.vy = rnd(.35, .95) * (flake ? .85 : 1);
+      p.vx = rnd(-.12, .12);
+      p.vflip = 0;
+      p.flip = 0;
+    }
     return p;
   };
 

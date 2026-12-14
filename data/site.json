@@ -179,5 +179,9 @@
         "text": "We keep learning, trying new things and cooking with the same joy as on that first evening. Come by, we’d love to treat you."
       }
     ]
+  },
+  "season": {
+    "name": "winter",
+    "until": "2027-01-06"
   }
 }

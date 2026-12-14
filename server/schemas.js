@@ -59,6 +59,7 @@ export const siteSchema = z.object({
     payment: localized.nullable(),
     pickup: z.boolean().nullable(),
   }),
+  season: z.object({ name: z.enum(['winter']), until: z.string() }).nullable().optional(),
   story: z.object(Object.fromEntries(['cs', 'uk', 'en'].map((l) => [l, z.array(z.object({
     title: z.string(), text: z.string(), quote: z.string().optional(), promise: z.boolean().optional(),
   })).nullable()]))),
