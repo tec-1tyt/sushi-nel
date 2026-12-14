@@ -1,6 +1,7 @@
 // The document shell shared by all pages: <head>, navigation, footer and the fixed layers.
 import { config } from '../config.js';
 import { icons } from './icons.js';
+import { tree } from './winter.js';
 import { jsonLd, langPath } from './seo.js';
 import { bootScript } from '../security.js';
 import { asset, esc, placeholder } from './util.js';
@@ -24,7 +25,7 @@ function head({ lang, c, t, title, description, path, noindex }) {
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${esc(canonical)}">
 ${hreflang}<link rel="alternate" hreflang="x-default" href="${url}${path}">
-<meta name="theme-color" content="${season(c) === 'winter' ? '#e4edf8' : '#fadbe4'}">
+<meta name="theme-color" content="${season(c) === 'winter' ? '#def0ee' : '#fadbe4'}">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="restaurant">
 <meta property="og:site_name" content="${esc(c.site.name)}">
@@ -89,6 +90,7 @@ function footer({ lang, c, t, home }) {
     : `<p>${placeholder(t.footer.legalMissing)}</p>`;
   const ctaHref = home ? '#menu' : `${langPath(lang)}#menu`;
   return `<footer class="foot">
+  ${season(c) === 'winter' ? tree('xtree--foot') : ''}
   <a class="foot__cta" href="${ctaHref}" data-grab><span data-foot-word>${esc(t.footer.cta)}</span>${icons.arrow()}</a>
   <div class="foot__grid">
     <img class="foot__logo" src="/img/logo/logo-320.webp" width="320" height="320" alt="${esc(s.name)}" loading="lazy" decoding="async">
@@ -144,7 +146,7 @@ function clientData({ lang, c, t, home }) {
 }
 
 // Holiday look: on while data/site.json has a season that has not ended yet
-const season = (c) => (c.site.season && c.site.season.until >= new Date().toISOString().slice(0, 10) ? c.site.season.name : '');
+export const season = (c) => (c.site.season && c.site.season.until >= new Date().toISOString().slice(0, 10) ? c.site.season.name : '');
 
 export function page({ lang, c, t, title, description, path, body, home = false, noindex = false, extra = '' }) {
   return `<!doctype html>

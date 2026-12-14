@@ -2,7 +2,8 @@
 import { config } from '../config.js';
 import { livePromotions } from '../content.js';
 import { icons } from './icons.js';
-import { page } from './layout.js';
+import { page, season } from './layout.js';
+import { drift, tree } from './winter.js';
 import { branch } from './ornaments.js';
 import { asset, esc, exists, fill, kanji, money, picture, placeholder } from './util.js';
 
@@ -356,6 +357,7 @@ function heroSection(c, lang, t) {
     <p class="status js-only" data-status></p>
   </div>
   <div class="hanko" role="img" aria-label="${esc(h.seal)}"><span aria-hidden="true">桜</span></div>
+  ${season(c) === 'winter' ? `${tree('xtree--hero')}${drift()}` : ''}
 </section>`;
 }
 

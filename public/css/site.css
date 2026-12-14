@@ -689,15 +689,26 @@ html:has(.dlg[open]) .chop { opacity: 0 !important; }
 
 /* ---------- winter holidays (switched on by data/site.json "season") ---------- */
 html:has(> body.winter) {
-  --ink: #e4edf8; --ink-2: #d5e2f3; --ink-3: #c3d4ec; --blush: #d9e5f5;
-  --line: rgb(28 36 51 / .14); --line-2: rgb(28 36 51 / .3);
-  --rice: #1c2433; --rice-2: #3d4a60; --ash: #44536b;
-  --sakura: #2b558a; --petal: #8fb0dc; --plate: #fbfdff;
+  --ink: #def0ee; --ink-2: #cbe6e4; --ink-3: #b3dad9; --blush: #c4e2e6;
+  --line: rgb(12 52 58 / .16); --line-2: rgb(12 52 58 / .34);
+  --rice: #0c2f36; --rice-2: #23474d; --ash: #2f545a;
+  --sakura: #0c6466; --petal: #5ca9a8; --plate: #fbfffe;
 }
-.winter .hero { background: radial-gradient(120% 90% at 85% 40%, #c7dbf4 0%, var(--ink) 62%); }
-.winter .nav.is-solid { background: rgb(228 237 248 / .94); }
-.winter .leaflet-control-attribution { background: rgb(228 237 248 / .85) !important; }
-.winter .dlg::backdrop { background: rgb(28 46 80 / .45); }
+.winter .hero { background: radial-gradient(110% 85% at 88% 42%, #7fc3c8 0%, #b9dfe0 34%, var(--ink) 70%); }
+.winter .nav.is-solid { background: rgb(222 240 238 / .95); }
+.winter .leaflet-control-attribution { background: rgb(222 240 238 / .88) !important; }
+.winter .dlg::backdrop { background: rgb(8 45 52 / .55); }
+.winter .promo { background: linear-gradient(160deg, #1c6b70 0%, #0e4a55 100%); }
+.winter .about { background: linear-gradient(180deg, var(--ink) 0%, #a9d6d8 50%, var(--ink) 100%); }
+/* deep spruce sections: light text on blue-green */
+.winter .delivery, .winter .foot {
+  --ink: #0e3b45; --ink-2: #0b323b; --rice: #effaf8; --rice-2: #cbe6e2; --ash: #a5cfcb;
+  --line: rgb(239 250 248 / .2); --line-2: rgb(239 250 248 / .36); --sakura: #93e3d6; --hanko-hi: #ffc0b4;
+  color: var(--rice);
+}
+.winter .delivery { background: radial-gradient(90% 70% at 90% 0%, #1f6f70 0%, #0e3b45 70%); }
+.winter .foot { background: linear-gradient(180deg, #0e3b45, #082a33); }
+.winter .dock { border-top-color: var(--line); }
 .winter .leaflet-tile { filter: saturate(.55) brightness(1.02); }
 .winter #pre-petal stop:nth-child(1) { stop-color: #8fb0dc; }
 .winter #pre-petal stop:nth-child(2) { stop-color: #c5d8f2; }
@@ -721,3 +732,27 @@ html:has(> body.winter) {
 @keyframes lights { from { opacity: .65; } to { opacity: 1; } }
 .rm .winter::before { animation: none; }
 @media (max-width: 999px) { .winter::before { filter: none; } }
+
+/* ---------- the tree and the snow drifts ---------- */
+.xtree { display: block; height: auto; overflow: visible; pointer-events: none; }
+.xtree__shadow { fill: #fff; opacity: .92; }
+.xtree__snow { fill: none; stroke: #f4fbfd; stroke-width: 4.5; stroke-linecap: round; }
+.xtree__garland { fill: none; stroke: #f3c653; stroke-width: 2.2; stroke-dasharray: 1 5; stroke-linecap: round; }
+.xtree__star { fill: #f3b92f; stroke: #fff1c4; stroke-width: 1.2; filter: drop-shadow(0 0 6px rgb(255 205 90 / .85)); }
+.xtree__light { fill: #ffe9a3; animation: twinkle 1.8s ease-in-out infinite alternate; }
+.xtree__light--1 { animation-delay: .6s; }
+.xtree__light--2 { animation-delay: 1.2s; }
+@keyframes twinkle { from { opacity: .25; } to { opacity: 1; } }
+.rm .xtree__light { animation: none; }
+.xtree--hero { position: absolute; z-index: 2; right: 2px; top: calc(var(--nav) + 2px); width: 86px; }
+.drift { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 34px; z-index: 0; pointer-events: none; }
+.drift__back { fill: #fff; opacity: .6; }
+.drift__front { fill: #f7fdfd; }
+.winter .hanko { display: none; }
+.xtree--foot { width: 130px; margin: 0 0 -6px auto; }
+@media (min-width: 1000px) {
+  .xtree--hero { top: auto; bottom: 46px; right: calc(var(--gut) - 6px); width: clamp(170px, 15vw, 240px); }
+  .winter .hero .status { padding-right: clamp(180px, 16vw, 250px); }
+  .drift { height: 56px; }
+  .xtree--foot { position: absolute; right: calc(var(--gut) + 150px); top: 40px; width: 210px; margin: 0; }
+}
