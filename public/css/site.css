@@ -734,15 +734,15 @@ html:has(> body.winter) {
 @media (max-width: 999px) { .winter::before { filter: none; } }
 
 /* ---------- the tree and the snow drifts ---------- */
-.xtree { display: block; height: auto; overflow: visible; pointer-events: none; }
-.xtree__shadow { fill: #fff; opacity: .92; }
-.xtree__snow { fill: none; stroke: #f4fbfd; stroke-width: 4.5; stroke-linecap: round; }
-.xtree__garland { fill: none; stroke: #f3c653; stroke-width: 2.2; stroke-dasharray: 1 5; stroke-linecap: round; }
-.xtree__star { fill: #f3b92f; stroke: #fff1c4; stroke-width: 1.2; filter: drop-shadow(0 0 6px rgb(255 205 90 / .85)); }
-.xtree__light { fill: #ffe9a3; animation: twinkle 1.8s ease-in-out infinite alternate; }
+.xtree { display: block; position: relative; pointer-events: none; }
+.xtree__img { display: block; width: 100%; height: auto; user-select: none; }
+.xtree__lights { position: absolute; inset: 0; width: 100%; height: 100%; }
+.xtree__glow { fill: #ffd76a; opacity: .38; }
+.xtree__bulb { fill: #fff6cf; }
+.xtree__light { animation: twinkle 1.8s ease-in-out infinite alternate; }
 .xtree__light--1 { animation-delay: .6s; }
 .xtree__light--2 { animation-delay: 1.2s; }
-@keyframes twinkle { from { opacity: .25; } to { opacity: 1; } }
+@keyframes twinkle { from { opacity: .2; } to { opacity: 1; } }
 .rm .xtree__light { animation: none; }
 .xtree-btn { display: block; position: relative; padding: 0; background: none; border: 0; cursor: pointer; }
 .xtree--hero-btn { position: absolute; z-index: 4; right: 2px; top: calc(var(--nav) + 2px); width: 92px; }
@@ -774,11 +774,9 @@ html:has(> body.winter) {
 .rm .xtree-btn .xtree { animation: none; }
 
 /* ---------- the wreath, hanging on its ribbon and swaying a little ---------- */
-.wreath { position: absolute; z-index: 3; left: 4px; top: 0; width: 78px; transform-origin: 50% 0; animation: sway 4.5s ease-in-out infinite alternate; pointer-events: none; }
-.wreath svg { display: block; width: 100%; overflow: visible; filter: drop-shadow(0 10px 12px rgb(8 45 52 / .28)); margin-top: -4px; }
+.wreath { position: absolute; z-index: 3; left: 4px; top: 0; width: 82px; transform-origin: 50% 0; will-change: transform; pointer-events: none; }
+.wreath__img { display: block; width: 100%; height: auto; margin-top: -12px; user-select: none; filter: drop-shadow(0 10px 10px rgb(8 45 52 / .28)); }
 .wreath__ribbon { display: block; width: 7px; height: calc(var(--nav) + 26px); margin: 0 auto; background: linear-gradient(90deg, #a81c16, #d8322a 50%, #a81c16); }
-@keyframes sway { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
-.rm .wreath { animation: none; }
 @media (min-width: 1000px) {
   .wreath { left: 52vw; width: clamp(110px, 10.5vw, 165px); }
   .wreath__ribbon { height: clamp(70px, 11vh, 110px); }
