@@ -9,6 +9,7 @@ import { initMotion } from './motion.js';
 import { initPetals } from './petals.js';
 import { initNav } from './nav.js';
 import { initStatus } from './status.js';
+import { initWinter } from './winter.js';
 
 const data = JSON.parse(document.getElementById('client-data').textContent);
 const guard = (name, fn) => { try { return fn(); } catch (err) { console.error(`[${name}]`, err); return undefined; } };
@@ -33,6 +34,7 @@ function scrollTo(target, offset) {
 guard('petals', () => initPetals(document.querySelector('[data-petals]')));
 guard('cursor', () => initCursor(document.querySelector('[data-chop]')));
 guard('consent', initConsent);
+guard('winter', initWinter);
 guard('nav', () => initNav({ scrollTo, lenis }));
 guard('status', () => initStatus(data));
 

@@ -30,6 +30,8 @@
       "other": "Найкращі суші в Хомутові",
       "otherLang": "uk",
       "slogan": "Sakura kvete na talíři.",
+      "sloganWinter": "Zima venku, svátky na talíři.",
+      "greeting": "Veselé Vánoce!",
       "toMenu": "Prohlédnout menu",
       "plateAlt": "Rolky nakrájené do srdcí a složené do květu sakury, bílý talíř, kresba z omáčky unagi",
       "seal": "Pečeť se znakem sakury"
@@ -276,6 +278,8 @@
       "other": "Nejlepší sushi v Chomutově",
       "otherLang": "cs",
       "slogan": "Сакура цвіте на тарілці.",
+      "sloganWinter": "Зима надворі, свято на тарілці.",
+      "greeting": "Веселих свят!",
       "toMenu": "Дивитися меню",
       "plateAlt": "Роли, нарізані сердечками й складені у квітку сакури, біла тарілка, малюнок соусом унагі",
       "seal": "Печатка зі знаком сакури"
@@ -522,6 +526,8 @@
       "other": "Nejlepší sushi v Chomutově · Найкращі суші в Хомутові",
       "otherLang": "cs",
       "slogan": "Sakura blooms on the plate.",
+      "sloganWinter": "Winter outside, a feast on the plate.",
+      "greeting": "Merry Christmas!",
       "toMenu": "See the menu",
       "plateAlt": "Rolls cut into hearts and arranged as a sakura flower, white plate, unagi sauce drawing",
       "seal": "Seal with the sakura character"

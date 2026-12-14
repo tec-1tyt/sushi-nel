@@ -90,7 +90,7 @@ function footer({ lang, c, t, home }) {
     : `<p>${placeholder(t.footer.legalMissing)}</p>`;
   const ctaHref = home ? '#menu' : `${langPath(lang)}#menu`;
   return `<footer class="foot">
-  ${season(c) === 'winter' ? tree('xtree--foot') : ''}
+  ${season(c) === 'winter' ? tree('xtree--foot', t.hero.greeting) : ''}
   <a class="foot__cta" href="${ctaHref}" data-grab><span data-foot-word>${esc(t.footer.cta)}</span>${icons.arrow()}</a>
   <div class="foot__grid">
     <img class="foot__logo" src="/img/logo/logo-320.webp" width="320" height="320" alt="${esc(s.name)}" loading="lazy" decoding="async">

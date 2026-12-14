@@ -744,15 +744,42 @@ html:has(> body.winter) {
 .xtree__light--2 { animation-delay: 1.2s; }
 @keyframes twinkle { from { opacity: .25; } to { opacity: 1; } }
 .rm .xtree__light { animation: none; }
-.xtree--hero { position: absolute; z-index: 2; right: 2px; top: calc(var(--nav) + 2px); width: 86px; }
+.xtree-btn { display: block; position: relative; padding: 0; background: none; border: 0; cursor: pointer; }
+.xtree--hero-btn { position: absolute; z-index: 4; right: 2px; top: calc(var(--nav) + 2px); width: 92px; }
+.xtree-btn .xtree { width: 100%; transform-origin: 50% 96%; }
 .drift { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: 34px; z-index: 0; pointer-events: none; }
 .drift__back { fill: #fff; opacity: .6; }
 .drift__front { fill: #f7fdfd; }
 .winter .hanko { display: none; }
-.xtree--foot { width: 130px; margin: 0 0 -6px auto; }
+.xtree--foot-btn { width: 130px; margin: 0 0 -6px auto; }
 @media (min-width: 1000px) {
-  .xtree--hero { top: auto; bottom: 46px; right: calc(var(--gut) - 6px); width: clamp(170px, 15vw, 240px); }
+  .xtree--hero-btn { top: auto; bottom: 46px; right: calc(var(--gut) - 6px); width: clamp(170px, 15vw, 240px); }
   .winter .hero .status { padding-right: clamp(180px, 16vw, 250px); }
   .drift { height: 56px; }
-  .xtree--foot { position: absolute; right: calc(var(--gut) + 150px); top: 40px; width: 210px; margin: 0; }
+  .xtree--foot-btn { position: absolute; z-index: 2; right: calc(var(--gut) + 150px); top: 40px; width: 210px; margin: 0; }
+}
+
+/* ---------- the tree answers a tap ---------- */
+.xtree-btn:hover .xtree { animation: wiggle 1.6s ease-in-out infinite; }
+.xtree-btn.is-party .xtree { animation: wiggle .5s ease-in-out 4; }
+.xtree-btn.is-party .xtree__light { animation-duration: .25s; }
+.xtree-btn:focus-visible { outline: 2px solid var(--hanko); outline-offset: 4px; border-radius: 12px; }
+@keyframes wiggle { 25% { transform: rotate(2.6deg); } 75% { transform: rotate(-2.6deg); } }
+.xtree__hi { position: absolute; right: 4%; bottom: 100%; white-space: nowrap; padding: 7px 14px; border-radius: 999px 999px 4px 999px; background: #fff; color: #0c2f36; font: 700 1.05rem/1.2 var(--inkfont); box-shadow: 0 8px 22px rgb(8 45 52 / .22); opacity: 0; transform: translateY(8px) scale(.8); transition: opacity .25s, transform .35s var(--ease); pointer-events: none; }
+.xtree--hero-btn .xtree__hi { font-size: .92rem; }
+.is-party .xtree__hi { opacity: 1; transform: none; }
+@media (max-width: 999px) { .xtree--hero-btn .xtree__hi { bottom: auto; top: 100%; } }
+.xflake { position: absolute; font-style: normal; font-size: 14px; color: #fff; text-shadow: 0 0 4px #5ca9a8; pointer-events: none; animation: flake 1.7s ease-in forwards; }
+@keyframes flake { to { transform: translate(var(--dx), 110px) rotate(200deg); opacity: 0; } }
+.rm .xtree-btn .xtree { animation: none; }
+
+/* ---------- the wreath, hanging on its ribbon and swaying a little ---------- */
+.wreath { position: absolute; z-index: 3; left: 4px; top: 0; width: 78px; transform-origin: 50% 0; animation: sway 4.5s ease-in-out infinite alternate; pointer-events: none; }
+.wreath svg { display: block; width: 100%; overflow: visible; filter: drop-shadow(0 10px 12px rgb(8 45 52 / .28)); margin-top: -4px; }
+.wreath__ribbon { display: block; width: 7px; height: calc(var(--nav) + 26px); margin: 0 auto; background: linear-gradient(90deg, #a81c16, #d8322a 50%, #a81c16); }
+@keyframes sway { from { transform: rotate(-2.4deg); } to { transform: rotate(2.4deg); } }
+.rm .wreath { animation: none; }
+@media (min-width: 1000px) {
+  .wreath { left: 52vw; width: clamp(110px, 10.5vw, 165px); }
+  .wreath__ribbon { height: clamp(70px, 11vh, 110px); }
 }

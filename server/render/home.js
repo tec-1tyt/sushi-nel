@@ -3,7 +3,7 @@ import { config } from '../config.js';
 import { livePromotions } from '../content.js';
 import { icons } from './icons.js';
 import { page, season } from './layout.js';
-import { drift, tree } from './winter.js';
+import { drift, tree, wreath } from './winter.js';
 import { branch } from './ornaments.js';
 import { asset, esc, exists, fill, kanji, money, picture, placeholder } from './util.js';
 
@@ -349,7 +349,7 @@ function heroSection(c, lang, t) {
   <h1 class="hero__h1" id="hero-h" data-hero-h>${h.h1.map((l) => `<span class="ln"><span class="ln__in">${esc(l)}</span></span>`).join(' ')}</h1>
   <div class="hero__below">
     <p class="hero__other" lang="${esc(h.otherLang)}">${esc(h.other)}</p>
-    <p class="hero__slogan">${esc(h.slogan)}</p>
+    <p class="hero__slogan">${esc(season(c) === 'winter' ? h.sloganWinter : h.slogan)}</p>
     <div class="hero__cta">
       ${orderLink(c, t, 'btn btn--primary btn--xl', `<span>${esc(t.nav.order)}</span>`, 'data-morph data-grab')}
       <a class="tlink tlink--light hero__call" href="tel:${esc(c.site.phone)}">${icons.phone()}${esc(c.site.phoneDisplay)}</a>
@@ -357,7 +357,7 @@ function heroSection(c, lang, t) {
     <p class="status js-only" data-status></p>
   </div>
   <div class="hanko" role="img" aria-label="${esc(h.seal)}"><span aria-hidden="true">桜</span></div>
-  ${season(c) === 'winter' ? `${tree('xtree--hero')}${drift()}` : ''}
+  ${season(c) === 'winter' ? `${wreath()}${tree('xtree--hero', h.greeting)}${drift()}` : ''}
 </section>`;
 }
 
