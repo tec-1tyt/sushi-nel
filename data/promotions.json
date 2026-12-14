@@ -5,26 +5,26 @@
       "id": "set-of-the-week",
       "active": true,
       "main": true,
-      "validFrom": "2026-12-08",
-      "validTo": "2026-12-13",
-      "source": "Plakát od majitelky, 10.12.2026",
-      "price": 1000,
-      "oldPrice": 1150,
-      "dish": "phila-set",
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-20",
+      "source": "Zpráva od majitelky, 14.12.2026",
+      "price": 1200,
+      "oldPrice": 1450,
+      "dish": "mix-set",
       "title": {
-        "cs": "Set týdne: Set Philadelphia",
-        "uk": "Сет тижня: Сет Філадельфія",
-        "en": "Set of the week: Philadelphia Set"
+        "cs": "Set týdne: Set Mix",
+        "uk": "Сет тижня: Мікс Сет",
+        "en": "Set of the week: Mix Set"
       },
       "text": {
-        "cs": "Philadelphia Sake, Ebi, Sesame, Grilled a Unagi. Jen 1 000 Kč místo 1 150 Kč.",
-        "uk": "Philadelphia Sake, Ebi, Sesame, Grilled і Unagi. Лише 1 000 Kč замість 1 150 Kč.",
-        "en": "Philadelphia Sake, Ebi, Sesame, Grilled and Unagi. Only 1,000 Kč instead of 1,150 Kč."
+        "cs": "Tempura rolka, California Sake, Sopka Sezam, Jemný Ebi, Lehký Ebi a Futomaki Sake. Jen 1 200 Kč místo 1 450 Kč.",
+        "uk": "Темпура Рол, California Sake, Вулкан Сезам, Ніжний Ебі, Легкий Ебі та Футомакі Саке. Лише 1 200 Kč замість 1 450 Kč.",
+        "en": "Tempura Roll, California Sake, Volcano Sesame, Tender Ebi, Light Ebi and Futomaki Sake. Only 1,200 Kč instead of 1,450 Kč."
       },
       "terms": {
-        "cs": "Platí od 8. 12. do 13. 12. 2026. Pouze tento týden!",
-        "uk": "Діє з 8.12 до 13.12.2026. Лише цього тижня!",
-        "en": "Valid from 8 to 13 Dec 2026. This week only!"
+        "cs": "Platí od 15. 12. do 20. 12. 2026. Pouze tento týden!",
+        "uk": "Діє з 15.12 до 20.12.2026. Лише цього тижня!",
+        "en": "Valid from 15 to 20 Dec 2026. This week only!"
       }
     },
     {
