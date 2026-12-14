@@ -28,46 +28,59 @@ export function initWinter() {
   });
 }
 
-// The wreath hangs on its ribbon like a pendulum: the mouse or a finger pushes it, scrolling rocks it,
-// and a light breeze keeps it barely moving. It only animates while it is on screen.
+// The wreath hangs on its ribbon like a pendulum. It swings after the cursor or a finger, is rocked by
+// scrolling, and a light breeze keeps it barely moving. It only animates while it is on screen.
 function swingWreath(el) {
   if (!el || document.documentElement.classList.contains('rm')) return;
-  let angle = 0;      // degrees
+  const MAX = 28;     // degrees
+  let angle = 0;
   let speed = 0;      // degrees per frame
+  let follow = null;  // angle that points at the cursor, while it is close
   let visible = true;
   let frame = 0;
   let lastY = scrollY;
   let lastX = null;
-  const push = (v) => { speed = Math.max(-2.4, Math.min(2.4, speed + v)); };
+  const clamp = (v, m) => Math.max(-m, Math.min(m, v));
+  const push = (v) => { speed = clamp(speed + v, 2.6); };
 
   const tick = (now) => {
-    const breeze = Math.sin(now / 1300) * 1.6;
-    speed += (breeze - angle) * 0.0065;   // gravity pulls back towards rest
-    speed *= 0.982;                       // air slows it down
-    angle = Math.max(-28, Math.min(28, angle + speed));
+    const rest = follow === null ? Math.sin(now / 1300) * 1.8 : follow;
+    speed += (rest - angle) * (follow === null ? 0.0065 : 0.016);
+    speed *= follow === null ? 0.982 : 0.93;   // settles on the cursor, swings freely after it leaves
+    angle = clamp(angle + speed, MAX);
     el.style.transform = `rotate(${angle.toFixed(2)}deg)`;
     frame = visible && !document.hidden ? requestAnimationFrame(tick) : 0;
   };
   const wake = () => { if (!frame && visible && !document.hidden) frame = requestAnimationFrame(tick); };
 
-  // A pointer passing through (or near) the wreath drags it along
-  addEventListener('pointermove', (e) => {
+  const aim = (e) => {
     const dx = lastX === null ? 0 : e.clientX - lastX;
     lastX = e.clientX;
-    if (!visible || !dx) return;
-    const r = el.querySelector('img').getBoundingClientRect();
-    const d = Math.hypot(e.clientX - (r.left + r.width / 2), e.clientY - (r.top + r.height / 2));
-    if (d < r.width) push(-dx * 0.02 * (1 - d / r.width));
-  }, { passive: true });
-  addEventListener('pointerdown', (e) => {
-    lastX = e.clientX;
-    const r = el.querySelector('img').getBoundingClientRect();
-    if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) push(e.clientX < r.left + r.width / 2 ? -1.6 : 1.6);
-  }, { passive: true });
+    if (!visible) return;
+    // Where the ribbon is tied, and where the wreath hangs when at rest
+    const host = el.offsetParent.getBoundingClientRect();
+    const px = host.left + el.offsetLeft + el.offsetWidth / 2;
+    const py = host.top + el.offsetTop;
+    const length = el.offsetHeight - el.offsetWidth / 2;
+    const reach = Math.max(170, el.offsetWidth * 1.7);
+    if (Math.hypot(e.clientX - px, e.clientY - (py + length)) < reach) {
+      follow = clamp((-Math.atan2(e.clientX - px, Math.max(60, e.clientY - py)) * 180) / Math.PI, 24);
+      push(-dx * 0.035);
+      wake();
+    } else {
+      follow = null;
+    }
+  };
+  const release = () => { follow = null; lastX = null; };
+  addEventListener('pointermove', aim, { passive: true });
+  addEventListener('pointerdown', (e) => { lastX = e.clientX; aim(e); }, { passive: true });
+  addEventListener('pointerup', (e) => { if (e.pointerType !== 'mouse') release(); }, { passive: true });
+  addEventListener('pointercancel', release, { passive: true });
+  document.documentElement.addEventListener('pointerleave', release);
   addEventListener('scroll', () => {
     const dy = scrollY - lastY;
     lastY = scrollY;
-    push(Math.max(-60, Math.min(60, dy)) * 0.012);
+    push(clamp(dy, 60) * 0.012);
     wake();
   }, { passive: true });
   if ('IntersectionObserver' in window) {

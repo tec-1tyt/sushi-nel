@@ -79,6 +79,7 @@ export function createApp() {
       const versioned = res.req?.query?.v;
       if (versioned) res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
       else if (/\.(avif|webp|jpg|png|woff2)$/.test(path)) res.setHeader('Cache-Control', 'public, max-age=2592000');
+      else if (/\.js$/.test(path)) res.setHeader('Cache-Control', 'public, max-age=0, must-revalidate');
       else res.setHeader('Cache-Control', 'public, max-age=3600');
     },
   }));
