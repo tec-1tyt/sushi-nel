@@ -79,6 +79,7 @@ export const promotionsSchema = z.object({
     price: z.number().optional(),       // headline price of a deal, e.g. set of the week
     oldPrice: z.number().optional(),
     dish: z.string().optional(),        // menu item shown with the deal
+    dishImg: z.string().optional(),     // or a ready tile in public/img/menu/<name>-360|480
     photo: z.string().optional(),       // or a venue photo (public/img/venue/<name>-480|770)
     thresholdExcludes: z.array(z.string()).optional(),
     gift: z.string().optional(),

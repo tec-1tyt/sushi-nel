@@ -5,27 +5,27 @@
       "id": "set-of-the-week",
       "active": true,
       "main": true,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-20",
-      "source": "Zpráva od majitelky, 14.12.2026",
-      "price": 1200,
-      "oldPrice": 1450,
-      "dish": "mix-set",
+      "validFrom": "2026-12-22",
+      "validTo": "2026-12-27",
+      "source": "Příběh na Instagramu, 22.12.2026",
+      "price": 1100,
+      "oldPrice": 1250,
       "title": {
-        "cs": "Set týdne: Set Mix",
-        "uk": "Сет тижня: Мікс Сет",
-        "en": "Set of the week: Mix Set"
+        "cs": "Set týdne: Sakura Set",
+        "uk": "Сет тижня: Сакура Сет",
+        "en": "Set of the week: Sakura Set"
       },
       "text": {
-        "cs": "Tempura rolka, California Sake, Sopka Sezam, Jemný Ebi, Lehký Ebi a Futomaki Sake. Jen 1 200 Kč místo 1 450 Kč.",
-        "uk": "Темпура Рол, California Sake, Вулкан Сезам, Ніжний Ебі, Легкий Ебі та Футомакі Саке. Лише 1 200 Kč замість 1 450 Kč.",
-        "en": "Tempura Roll, California Sake, Volcano Sesame, Tender Ebi, Light Ebi and Futomaki Sake. Only 1,200 Kč instead of 1,450 Kč."
+        "cs": "Sakura, Sýrová rolka, Grilovaná Philadelphia a nigiri: losos 3 ks, úhoř 3 ks, kreveta 3 ks. Jen 1 100 Kč místo 1 250 Kč.",
+        "uk": "Сакура, Сирний рол, Філадельфія гриль та нігірі: лосось 3 шт., вугор 3 шт., креветка 3 шт. Лише 1 100 Kč замість 1 250 Kč.",
+        "en": "Sakura, Cheese roll, Grilled Philadelphia and nigiri: salmon 3 pcs, eel 3 pcs, shrimp 3 pcs. Only 1,100 Kč instead of 1,250 Kč."
       },
       "terms": {
-        "cs": "Platí od 15. 12. do 20. 12. 2026. Pouze tento týden!",
-        "uk": "Діє з 15.12 до 20.12.2026. Лише цього тижня!",
-        "en": "Valid from 15 to 20 Dec 2026. This week only!"
-      }
+        "cs": "Platí od 22. 12. do 27. 12. 2026. Pouze tento týden!",
+        "uk": "Діє з 22.12 до 27.12.2026. Лише цього тижня!",
+        "en": "Valid from 22 to 27 Dec 2026. This week only!"
+      },
+      "dishImg": "deal-sakura-set"
     },
     {
       "id": "tempura-1000",
