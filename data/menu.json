@@ -91,7 +91,7 @@
             "uk": "Темпура Рол, California Sake, Вулкан Сезам, Ніжний Ебі, Легкий Ебі, Футомакі Саке",
             "en": "Tempura Roll, California Sake, Volcano Sesame, Tender Ebi, Light Ebi, Futomaki Sake"
           },
-          "price": 1450,
+          "price": 1400,
           "allergens": [
             "crustaceans",
             "fish",
@@ -228,6 +228,54 @@
             "fish"
           ],
           "available": true
+        },
+        {
+          "id": "sakura-royal-set",
+          "name": {
+            "cs": "Sakura Royal Set",
+            "uk": "Сакура Роял Сет",
+            "en": "Sakura Royal Set"
+          },
+          "desc": {
+            "cs": "Sakura (sushi rýže s kaviárem tobiko, kreveta v tempuře, čerstvá okurka, křupavé rýžové kuličky), Sýrová rolka (grilovaný čedar, losos, čerstvá okurka, omáčka unagi, salát wakame), Grilovaná Philadelphia, nigiri s lososem 3 ks, nigiri s úhořem 3 ks, nigiri s krevetou 3 ks",
+            "uk": "Сакура (рис для суші з ікрою тобіко, креветка в темпурі, свіжий огірок, хрусткі рисові кульки), Сирний рол (гриль чеддер, лосось, свіжий огірок, соус Унагі, салат вакаме), Філадельфія гриль, нігірі з лососем 3 шт., нігірі з вугром 3 шт., нігірі з креветкою 3 шт.",
+            "en": "Sakura (sushi rice with tobiko roe, tempura shrimp, fresh cucumber, crispy rice balls), Cheese roll (grilled cheddar, salmon, fresh cucumber, Unagi sauce, wakame salad), Grilled Philadelphia, salmon nigiri 3 pcs, eel nigiri 3 pcs, shrimp nigiri 3 pcs"
+          },
+          "price": 1100,
+          "allergens": [
+            "milk",
+            "crustaceans",
+            "fish",
+            "molluscs",
+            "gluten"
+          ],
+          "available": true,
+          "badge": "new"
+        },
+        {
+          "id": "ocean-luxury-set",
+          "name": {
+            "cs": "Ocean Luxury Set",
+            "uk": "Оушен Люкс Сет",
+            "en": "Ocean Luxury Set"
+          },
+          "desc": {
+            "cs": "Tempura Ebi, Kraken, Futomaki Seven, Modrá perla, Tichý oceán. V ceně setu je sójová omáčka 50 ml, wasabi 5 g a nakládaný zázvor 10 g",
+            "uk": "Темпура Ебі, Кракен, Футомакі Севен, Блакитна перлина, Тихий океан. У ціну сету входять соєвий соус 50 мл, васабі 5 г і мариновий імбир 10 г",
+            "en": "Tempura Ebi, Kraken, Futomaki Seven, Blue Pearl, Silent Ocean. Soy sauce 50 ml, wasabi 5 g and pickled ginger 10 g are included"
+          },
+          "price": 2300,
+          "allergens": [
+            "crustaceans",
+            "gluten",
+            "fish",
+            "soybeans",
+            "milk",
+            "molluscs",
+            "onion"
+          ],
+          "available": true,
+          "badge": "new"
         },
         {
           "id": "summer-set",
@@ -598,7 +646,7 @@
             "uk": "Норі, рис, креветка, крабове м'ясо (сурімі), соус на основі майонезу, авокадо, лосось, соус Унагі, нитки перцю",
             "en": "Nori, rice, shrimp, crab meat (surimi), mayonnaise-based sauce, avocado, salmon, Unagi sauce, chili threads"
           },
-          "price": 300,
+          "price": 379,
           "allergens": [
             "crustaceans",
             "fish",
@@ -619,7 +667,7 @@
             "uk": "Норі, рис, лосось, креветка, соус Унагі, сушена цибулька",
             "en": "Nori, rice, salmon, shrimp, Unagi sauce, dried onions"
           },
-          "price": 320,
+          "price": 359,
           "allergens": [
             "crustaceans",
             "fish",
@@ -639,7 +687,7 @@
             "uk": "Норі, рис, крем-сир, лосось, креветка в темпурі, сир Чеддер, соус Унагі, кукурудзяні кульки",
             "en": "Nori, rice, cream cheese, salmon, tempura shrimp, Cheddar cheese, unagi sauce, corn balls"
           },
-          "price": 300,
+          "price": 329,
           "allergens": [
             "gluten",
             "milk",
@@ -661,7 +709,7 @@
             "uk": "Норі, рис, крем-сир, авокадо, креветка в темпурі, сурімі краб, ікра тобіко",
             "en": "Nori, rice, cream cheese, avocado, tempura shrimp, surimi crab, tobiko roe"
           },
-          "price": 320,
+          "price": 339,
           "allergens": [
             "gluten",
             "milk",
@@ -682,7 +730,7 @@
             "uk": "Норі, рис, крем-сир, ікра тобіко, креветка, сурімі, авокадо, лосось",
             "en": "Nori, rice, cream cheese, tobiko roe, shrimp, surimi, avocado, salmon"
           },
-          "price": 340,
+          "price": 369,
           "allergens": [
             "gluten",
             "milk",
@@ -703,13 +751,141 @@
             "uk": "Норі, лосось, креветка, ікра тобіко, рис, сурімі",
             "en": "Nori, salmon, shrimp, tobiko roe, rice, surimi"
           },
-          "price": 320,
+          "price": 370,
           "allergens": [
             "gluten",
             "crustaceans",
             "fish"
           ],
           "available": true
+        },
+        {
+          "id": "tempura-ebi",
+          "name": {
+            "cs": "Tempura Ebi",
+            "uk": "Темпура Ебі",
+            "en": "Tempura Ebi"
+          },
+          "desc": {
+            "cs": "Sushi rýže, nori, krémový sýr, losos, avokádo, čerstvá okurka, oranžové tobiko, kreveta v křupavé tempuře, omáčka unagi, chilli nitky",
+            "uk": "Рис для суші, норі, вершковий сир, лосось, авокадо, свіжий огірок, помаранчева ікра тобіко, креветка в хрусткій темпурі, соус Унагі, нитки чилі",
+            "en": "Sushi rice, nori, cream cheese, salmon, avocado, fresh cucumber, orange tobiko, shrimp in crispy tempura, Unagi sauce, chili threads"
+          },
+          "price": 429,
+          "allergens": [
+            "fish",
+            "milk",
+            "crustaceans"
+          ],
+          "available": true,
+          "badge": "new"
+        },
+        {
+          "id": "kraken",
+          "name": {
+            "cs": "Kraken",
+            "uk": "Кракен",
+            "en": "Kraken"
+          },
+          "desc": {
+            "cs": "Černá sushi rýže, nori, krémový sýr, kreveta, avokádo, čerstvá okurka, červené tobiko, sýrová čepička, mini chobotničky v omáčce unagi, jarní cibulka",
+            "uk": "Чорний рис для суші, норі, вершковий сир, креветка, авокадо, свіжий огірок, червона ікра тобіко, сирна шапочка, міні-восьминоги в соусі Унагі, зелена цибулька",
+            "en": "Black sushi rice, nori, cream cheese, shrimp, avocado, fresh cucumber, red tobiko, cheese cap, baby octopus in Unagi sauce, spring onion"
+          },
+          "price": 499,
+          "allergens": [
+            "eggs",
+            "fish",
+            "milk",
+            "molluscs",
+            "onion",
+            "crustaceans"
+          ],
+          "available": true,
+          "badge": "new"
+        },
+        {
+          "id": "blue-pearl",
+          "name": {
+            "cs": "Modrá perla",
+            "uk": "Блакитна перлина",
+            "en": "Blue Pearl"
+          },
+          "desc": {
+            "cs": "Sushi rýže, nori, krémový sýr, losos, kreveta, avokádo, křupavý tempurový obal, modrá sýrová čepička, červené jikry tobiko, omáčka unagi",
+            "uk": "Рис для суші, норі, вершковий сир, лосось, креветка, авокадо, хрустка темпура, блакитна сирна шапочка, червона ікра тобіко, соус Унагі",
+            "en": "Sushi rice, nori, cream cheese, salmon, shrimp, avocado, crispy tempura coating, blue cheese cap, red tobiko roe, Unagi sauce"
+          },
+          "price": 459,
+          "allergens": [
+            "crustaceans",
+            "fish",
+            "milk",
+            "molluscs"
+          ],
+          "available": true,
+          "badge": "new"
+        },
+        {
+          "id": "futomaki-lux",
+          "name": {
+            "cs": "Futomaki Lux",
+            "uk": "Футомакі Люкс",
+            "en": "Futomaki Lux"
+          },
+          "desc": {
+            "cs": "Černá sushi rýže, nori, losos v tempuře, kreveta, krémový sýr, avokádo, čerstvá okurka, jarní cibulka, červené jikry tobiko",
+            "uk": "Чорний рис для суші, норі, лосось у темпурі, креветка, вершковий сир, авокадо, свіжий огірок, зелена цибулька, червона ікра тобіко",
+            "en": "Black sushi rice, nori, tempura salmon, shrimp, cream cheese, avocado, fresh cucumber, spring onion, red tobiko roe"
+          },
+          "price": 439,
+          "allergens": [
+            "molluscs",
+            "milk",
+            "fish",
+            "onion",
+            "lupin"
+          ],
+          "available": true,
+          "badge": "new"
+        },
+        {
+          "id": "silent-ocean",
+          "name": {
+            "cs": "Tichý oceán",
+            "uk": "Тихий океан",
+            "en": "Silent Ocean"
+          },
+          "desc": {
+            "cs": "Modrá sushi rýže, nori, krémový sýr, losos, kreveta, avokádo, čerstvá okurka, strouhaný kokos",
+            "uk": "Блакитний рис для суші, норі, вершковий сир, лосось, креветка, авокадо, свіжий огірок, кокосова стружка",
+            "en": "Blue sushi rice, nori, cream cheese, salmon, shrimp, avocado, fresh cucumber, grated coconut"
+          },
+          "price": 474,
+          "allergens": [
+            "lupin",
+            "molluscs",
+            "fish",
+            "eggs",
+            "milk"
+          ],
+          "available": true,
+          "badge": "new"
+        },
+        {
+          "id": "ebi-texture",
+          "name": {
+            "cs": "Ebi Texture",
+            "uk": "Ебі Текстура",
+            "en": "Ebi Texture"
+          },
+          "price": 290,
+          "allergens": [
+            "crustaceans",
+            "fish"
+          ],
+          "available": true,
+          "badge": "new"
         },
         {
           "id": "queen-s-crown",
@@ -731,7 +907,7 @@
                 "uk": "1 шт, лосось",
                 "en": "1 pc, salmon"
               },
-              "price": 150
+              "price": 160
             },
             {
               "id": "1-pc-shrimp",
@@ -2529,7 +2705,7 @@
             "uk": "Соєвий соус 50 мл",
             "en": "Soy sauce 50 ml"
           },
-          "price": 10,
+          "price": 15,
           "allergens": [
             "soybeans"
           ],
@@ -2542,7 +2718,7 @@
             "uk": "Соєвий соус 100 мл",
             "en": "Soy sauce 100 ml"
           },
-          "price": 20,
+          "price": 30,
           "allergens": [
             "soybeans"
           ],
@@ -2555,7 +2731,7 @@
             "uk": "Unagi",
             "en": "Unagi"
           },
-          "price": 10,
+          "price": 20,
           "allergens": [
             "soybeans"
           ],
@@ -2568,7 +2744,7 @@
             "uk": "Teriyaki",
             "en": "Teriyaki"
           },
-          "price": 10,
+          "price": 20,
           "allergens": [
             "soybeans"
           ],
@@ -2580,6 +2756,47 @@
             "cs": "Sladkokyselá chilli omáčka",
             "uk": "Чилі солодко-кислий соус",
             "en": "Chilli sweet and sour sauce"
+          },
+          "price": 20,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "id": "cheddar-sauce",
+          "name": {
+            "cs": "Čedarová omáčka",
+            "uk": "Чеддер соус",
+            "en": "Cheddar sauce"
+          },
+          "desc": {
+            "cs": "Jemná krémová omáčka s čedarem. Skvěle se hodí k hranolkům, nugetám nebo křupavým sushi rolkám",
+            "uk": "Ніжний кремовий соус із чеддером. Чудово пасує до картоплі фрі, нагетсів або хрустких суші-ролів",
+            "en": "Smooth creamy cheddar sauce. Great with fries, nuggets or crispy sushi rolls"
+          },
+          "price": 50,
+          "allergens": [
+            "milk",
+            "eggs"
+          ],
+          "available": true
+        },
+        {
+          "id": "wasabi-5-g",
+          "name": {
+            "cs": "Wasabi 5 g",
+            "uk": "Васабі 5 г",
+            "en": "Wasabi 5 g"
+          },
+          "price": 10,
+          "allergens": [],
+          "available": true
+        },
+        {
+          "id": "ginger-10-g",
+          "name": {
+            "cs": "Zázvor 10 g",
+            "uk": "Імбир 10 г",
+            "en": "Ginger 10 g"
           },
           "price": 10,
           "allergens": [],
