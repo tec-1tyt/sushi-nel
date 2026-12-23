@@ -144,6 +144,7 @@
       "otherTowns": "{towns} a další města",
       "byPhone": "cenu domluvíme po telefonu"
     },
+    "team": {"title": "Náš tým", "lead": "Lidé, kteří pro vás vaří a starají se o vás."},
     "about": {
       "title": "O nás",
       "lead": "V sále kvete sakura. Na stolech bonsaje a lampy, které večer svítí jen na dřevo a talíře.",
@@ -392,6 +393,7 @@
       "otherTowns": "{towns} та інші міста",
       "byPhone": "ціну домовимося телефоном"
     },
+    "team": {"title": "Наша команда", "lead": "Люди, які готують для вас і дбають про вас."},
     "about": {
       "title": "Про нас",
       "lead": "У залі цвіте сакура. На столах бонсаї й лампи, що ввечері світять лише на дерево й тарілки.",
@@ -640,6 +642,7 @@
       "otherTowns": "{towns} and other towns",
       "byPhone": "fee agreed by phone"
     },
+    "team": {"title": "Our team", "lead": "The people who cook for you and look after you."},
     "about": {
       "title": "About",
       "lead": "A sakura blooms in the room. Bonsai and small lamps on the tables; at night they light only the wood and the plates.",

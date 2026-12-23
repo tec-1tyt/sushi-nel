@@ -180,6 +180,12 @@
       }
     ]
   },
+  "team": [
+    {"photo": "chef", "name": {"cs": "Nelia", "uk": "Неля", "en": "Nelia"}, "role": {"cs": "Šéfkuchařka", "uk": "Шеф-кухар", "en": "Head chef"}},
+    {"photo": "sous-chef", "name": {"cs": "Olha", "uk": "Ольга", "en": "Olha"}, "role": {"cs": "Sous-chef", "uk": "Су-шеф", "en": "Sous-chef"}},
+    {"photo": "admin", "name": null, "role": {"cs": "Administrátorka", "uk": "Адміністратор", "en": "Administrator"}},
+    {"photo": "bartender", "name": null, "role": {"cs": "Barmanka a sushi mistryně", "uk": "Бармен-сушист", "en": "Bartender and sushi maker"}}
+  ],
   "season": {
     "name": "winter",
     "until": "2027-01-06"

@@ -687,6 +687,17 @@ html:has(.dlg[open]) .chop { opacity: 0 !important; }
 .offer__pic--photo { display: block; }
 .offer__pic--photo img { max-width: min(100%, 460px); margin-inline: auto; border-radius: 22px; box-shadow: 0 20px 44px rgb(122 30 60 / .18); }
 
+/* ---------- team ---------- */
+.team { padding: clamp(60px, 8vw, 120px) var(--gut); }
+.team__lead { margin-top: 12px; color: var(--rice-2); max-width: 46ch; }
+.team__list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 36px) clamp(12px, 2.4vw, 32px); margin-top: clamp(28px, 4vw, 52px); padding: 0; list-style: none; max-width: 1280px; }
+.member figure { margin: 0; }
+.member__img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 22px; box-shadow: 0 20px 44px rgb(12 47 54 / .2); }
+.member figcaption { display: grid; gap: 4px; padding-top: 14px; }
+.member__name { font: 700 var(--step-2)/1.05 var(--display); text-transform: uppercase; }
+.member__role { color: var(--sakura); font-weight: 600; line-height: 1.3; }
+@media (min-width: 900px) { .team__list { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
 /* ---------- winter holidays (switched on by data/site.json "season") ---------- */
 html:has(> body.winter) {
   --ink: #def0ee; --ink-2: #cbe6e4; --ink-3: #b3dad9; --blush: #c4e2e6;

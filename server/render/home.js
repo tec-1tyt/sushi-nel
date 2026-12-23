@@ -269,6 +269,20 @@ const igDirect = (url) => {
   return m ? `https://ig.me/m/${m[1]}` : url;
 };
 
+function teamSection(c, lang, t) {
+  const team = c.site.team || [];
+  if (!team.length) return '';
+  return `<section class="team" id="team" aria-labelledby="team-h">
+  <h2 class="h-sec" id="team-h">${esc(t.team.title)}</h2>
+  <p class="team__lead">${esc(t.team.lead)}</p>
+  <ul class="team__list">${team.map((m) => {
+    const role = m.role[lang];
+    const name = m.name?.[lang];
+    return `<li class="member"><figure>${picture({ base: `/img/team/${m.photo}`, widths: [360, 600], alt: name ? `${name}, ${role}` : role, width: 600, height: 750, sizes: '(min-width: 900px) 22vw, 46vw', imgCls: 'member__img' })}<figcaption>${name ? `<b class="member__name">${esc(name)}</b>` : ''}<span class="member__role">${esc(role)}</span></figcaption></figure></li>`;
+  }).join('')}</ul>
+</section>`;
+}
+
 function visitSection(c, lang, t) {
   const s = c.site;
   const routeUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${s.address.street}, ${s.address.zip} ${s.address.city}`)}`;
@@ -401,6 +415,6 @@ function dockAndPreloader(c, lang, t) {
 
 export function renderHome(c, lang) {
   const t = c.i18n[lang];
-  const body = [heroSection(c, lang, t), menuSection(c, lang, t), promoSection(c, lang, t), deliverySection(c, lang, t), aboutSection(c, lang, t), visitSection(c, lang, t)].join('\n');
+  const body = [heroSection(c, lang, t), menuSection(c, lang, t), promoSection(c, lang, t), deliverySection(c, lang, t), aboutSection(c, lang, t), teamSection(c, lang, t), visitSection(c, lang, t)].join('\n');
   return page({ lang, c, t, title: t.meta.title, description: t.meta.description, path: '/', body, home: true, extra: dockAndPreloader(c, lang, t) });
 }
