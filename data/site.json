@@ -181,8 +181,8 @@
     ]
   },
   "team": [
-    {"photo": "chef", "name": {"cs": "Nelia", "uk": "Неля", "en": "Nelia"}, "role": {"cs": "Šéfkuchařka", "uk": "Шеф-кухар", "en": "Head chef"}},
-    {"photo": "sous-chef", "name": {"cs": "Olha", "uk": "Ольга", "en": "Olha"}, "role": {"cs": "Sous-chef", "uk": "Су-шеф", "en": "Sous-chef"}},
+    {"photo": "chef", "name": {"cs": "Nelia", "uk": "Неля", "en": "Nelia"}, "role": {"cs": "Majitelka restaurace", "uk": "Власниця ресторану", "en": "Restaurant owner"}},
+    {"photo": "sous-chef", "name": {"cs": "Olha", "uk": "Ольга", "en": "Olha"}, "role": {"cs": "Šéfkuchařka", "uk": "Шеф-кухар", "en": "Head chef"}},
     {"photo": "admin", "name": {"cs": "Polina", "uk": "Поліна", "en": "Polina"}, "role": {"cs": "Administrátorka", "uk": "Адміністратор", "en": "Administrator"}},
     {"photo": "bartender", "name": {"cs": "Alina", "uk": "Аліна", "en": "Alina"}, "role": {"cs": "Barmanka a sushi mistryně", "uk": "Бармен-сушист", "en": "Bartender and sushi maker"}}
   ],
