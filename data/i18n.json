@@ -230,7 +230,7 @@
       "contact": "Kontakt",
       "follow": "Sledujte nás",
       "legal": "Provozovatel",
-      "legalMissing": "název firmy, IČO, sídlo",
+      "legalMissing": "název firmy, IČO, sídlo", "register": "Fyzická osoba zapsaná v živnostenském rejstříku",
       "privacy": "Zásady ochrany soukromí",
       "cookies": "Nastavení cookies",
       "rights": "Všechna práva vyhrazena."
@@ -479,7 +479,7 @@
       "contact": "Контакти",
       "follow": "Ми в мережах",
       "legal": "Юридичні дані",
-      "legalMissing": "назва фірми, IČO, адреса реєстрації",
+      "legalMissing": "назва фірми, IČO, адреса реєстрації", "register": "Фізична особа, внесена до реєстру підприємців Чехії (živnostenský rejstřík)",
       "privacy": "Політика конфіденційності",
       "cookies": "Налаштування cookies",
       "rights": "Усі права захищено."
@@ -728,7 +728,7 @@
       "contact": "Contact",
       "follow": "Follow us",
       "legal": "Legal",
-      "legalMissing": "company name, IČO, registered address",
+      "legalMissing": "company name, IČO, registered address", "register": "Sole trader registered in the Czech Trade Register (živnostenský rejstřík)",
       "privacy": "Privacy policy",
       "cookies": "Cookie settings",
       "rights": "All rights reserved."

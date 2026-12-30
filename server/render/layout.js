@@ -86,7 +86,7 @@ function nav({ lang, c, t, path, home }) {
 function footer({ lang, c, t, home }) {
   const s = c.site;
   const legal = s.legal.company
-    ? `<p>${esc(s.legal.company)}${s.legal.ico ? `, IČO ${esc(s.legal.ico)}` : ''}${s.legal.dic ? `, DIČ ${esc(s.legal.dic)}` : ''}${s.legal.seat ? `<br>${esc(s.legal.seat)}` : ''}</p>`
+    ? `<p>${esc(s.legal.company)}${s.legal.ico ? `, IČO ${esc(s.legal.ico)}` : ''}${s.legal.dic ? `, DIČ ${esc(s.legal.dic)}` : ''}${s.legal.seat ? `<br>${esc(s.legal.seat)}` : ''}<br>${esc(t.footer.register)}</p>`
     : `<p>${placeholder(t.footer.legalMissing)}</p>`;
   const ctaHref = home ? '#menu' : `${langPath(lang)}#menu`;
   return `<footer class="foot">
